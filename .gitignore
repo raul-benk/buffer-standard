@@ -1,0 +1,7 @@
+.env
+node_modules/
+outputs/
+*.log
+*.pid
+.DS_Store
+logs/

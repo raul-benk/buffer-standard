@@ -1,0 +1,140 @@
+{
+  "workflows": [
+    {
+      "id": "38699a98-0cff-483d-be23-340fb1610d83",
+      "name": "1A - Atualização do contexto",
+      "status": "published",
+      "version": 32,
+      "createdAt": "2025-12-07T15:14:45.340Z",
+      "updatedAt": "2026-03-12T19:49:09.515Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "38acf4b6-ad12-4cc4-bdea-6950ef8ea565",
+      "name": "1B - Normalização dos campos essenciais",
+      "status": "published",
+      "version": 12,
+      "createdAt": "2026-03-07T20:43:28.192Z",
+      "updatedAt": "2026-03-12T14:36:35.240Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "dac2e64f-4cbe-4a7f-b74e-0fb26bf5f439",
+      "name": "1C - Início manual",
+      "status": "published",
+      "version": 20,
+      "createdAt": "2026-02-10T14:01:15.468Z",
+      "updatedAt": "2026-03-17T13:56:03.871Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "cd381779-c9ed-4ba0-9164-1d2ecad0ab7b",
+      "name": "1D - Remoção dos fluxos",
+      "status": "draft",
+      "version": 7,
+      "createdAt": "2026-03-07T20:47:40.142Z",
+      "updatedAt": "2026-03-12T13:41:48.566Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "918aa28c-c622-43f6-a527-c7cc90e9a280",
+      "name": "2A - Analista Emocional",
+      "status": "published",
+      "version": 16,
+      "createdAt": "2025-12-07T15:14:45.530Z",
+      "updatedAt": "2026-03-12T22:28:01.768Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "711375d7-b54d-4ba2-ae79-e78a82cbafe3",
+      "name": "2B - Analista de Dados",
+      "status": "published",
+      "version": 22,
+      "createdAt": "2025-12-07T15:14:45.705Z",
+      "updatedAt": "2026-03-12T20:37:17.863Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "dee29c7e-0ef2-4191-b4eb-d2d394ab2bc2",
+      "name": "3A - Gateway de Agentes",
+      "status": "published",
+      "version": 10,
+      "createdAt": "2026-03-07T21:00:47.085Z",
+      "updatedAt": "2026-03-12T14:41:01.872Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "68f655dc-b0b3-453c-88f5-3b8164a45f96",
+      "name": "4A - Maestro",
+      "status": "published",
+      "version": 34,
+      "createdAt": "2026-02-10T13:57:16.626Z",
+      "updatedAt": "2026-03-12T22:13:44.103Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "4669f84e-7874-4f7f-a198-d87042506bba",
+      "name": "4B - Agendador",
+      "status": "published",
+      "version": 18,
+      "createdAt": "2026-02-10T13:59:06.217Z",
+      "updatedAt": "2026-03-12T14:48:25.660Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "a756ba84-bc3c-4cd8-8f18-eb25e34f3e05",
+      "name": "4C - Professor",
+      "status": "published",
+      "version": 15,
+      "createdAt": "2026-03-07T21:19:30.052Z",
+      "updatedAt": "2026-03-13T11:15:01.328Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "1bbe0ca6-89da-426f-82cc-c58f3961dc1f",
+      "name": "5A - Comunicador",
+      "status": "published",
+      "version": 14,
+      "createdAt": "2026-02-10T13:57:34.694Z",
+      "updatedAt": "2026-03-12T16:23:12.049Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "5854b4a6-7ae3-4359-a92e-2d518bfdd235",
+      "name": "TEST HL",
+      "status": "draft",
+      "version": 3,
+      "createdAt": "2026-03-17T13:45:35.134Z",
+      "updatedAt": "2026-03-17T13:51:57.715Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "d24bd759-a5b9-49ae-a82d-f03dcacadc53",
+      "name": "delete_contact.cmd",
+      "status": "published",
+      "version": 5,
+      "createdAt": "2025-12-07T15:14:46.443Z",
+      "updatedAt": "2026-02-12T15:53:02.814Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "926fba55-49bc-40c7-930c-cbf5310d64fe",
+      "name": "slots-horarios.config",
+      "status": "published",
+      "version": 4,
+      "createdAt": "2026-03-12T22:10:55.657Z",
+      "updatedAt": "2026-03-12T22:12:20.517Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    },
+    {
+      "id": "4ef1ddc1-a03f-4473-a320-a971d150017b",
+      "name": "test.cmd",
+      "status": "draft",
+      "version": 7,
+      "createdAt": "2025-12-07T15:14:46.628Z",
+      "updatedAt": "2026-03-12T19:20:45.526Z",
+      "locationId": "Xb9gDxwxYhdqtprGcb5E"
+    }
+  ],
+  "traceId": "27b6f7d3-17bd-4010-8201-9e609cc65475"
+}

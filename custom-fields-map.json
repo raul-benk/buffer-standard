@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-03-17T18:17:31.206Z",
+  "locationId": "Xb9gDxwxYhdqtprGcb5E",
+  "objectKeysRequestedInV2": [
+    "contact",
+    "business",
+    "opportunity"
+  ],
+  "summary": {
+    "total": 19,
+    "totalBeforeFilter": 127,
+    "filterKeyContains": "mensagem_recente",
+    "locationV1Count": 116,
+    "v2ByObjectKey": [
+      {
+        "objectKey": "contact",
+        "ok": false,
+        "count": 0,
+        "error": "HTTP 400: {\"message\":\"Api does not support objectKey of type contact or opportunity\",\"error\":\"Bad Request\",\"statusCode\":400}"
+      },
+      {
+        "objectKey": "business",
+        "ok": true,
+        "count": 11,
+        "error": null
+      },
+      {
+        "objectKey": "opportunity",
+        "ok": false,
+        "count": 0,
+        "error": "HTTP 400: {\"message\":\"Api does not support objectKey of type contact or opportunity\",\"error\":\"Bad Request\",\"statusCode\":400}"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "6rVWK8Y6GIy4uRzeimOn",
+      "name": "Mensagem Recente Buffer 8",
+      "key": "contact.mensagem_recente_8",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 8",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "AFXirORWBWmtRRdj0baK",
+      "name": "Mensagem recente Buffer",
+      "key": "contact.mensagem_recente",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "CRDnSl5PVYj45p7B91kP",
+      "name": "mensagem recente 14",
+      "key": "contact.mensagem_recente_14",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "D9sfcGTwVr4sUHGisGzA",
+      "name": "Mensagem Recente Buffer 9",
+      "key": "contact.mensagem_recente_9",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 9",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "FKy0EPH7wClnkgQxe43O",
+      "name": "Mensagem Recente Buffer 4",
+      "key": "contact.mensagem_recente_4",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 4",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "N6IcvQvYmA72KSDZ2mJd",
+      "name": "mensagem recente 15",
+      "key": "contact.mensagem_recente_15",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "PwpqoJnJRMgsLychxM3B",
+      "name": "Mensagem Recente Buffer 3",
+      "key": "contact.mensagem_recente_3",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 3",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "SDegsW1YaIPJ6GDBS9DF",
+      "name": "Mensagem Recente Buffer 5",
+      "key": "contact.mensagem_recente_5",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 5",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "SJh7Z8WHqkNbp1NeWZnI",
+      "name": "Mensagem Recente Buffer 1",
+      "key": "contact.mensagem_recente_1",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "Wslzj6uW2pCLbYsIMSda",
+      "name": "mensagem recente 13",
+      "key": "contact.mensagem_recente_13",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "axUQFNmszetkzOCfWByj",
+      "name": "Mensagem Recente Buffer 7",
+      "key": "contact.mensagem_recente_7",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 7",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "csR5ZAuWK9SPRCeSUvYG",
+      "name": "Mensagem Recente Buffer 12",
+      "key": "contact.mensagem_recente_12",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 12",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "dyUon4sgfwguV8u7fWP2",
+      "name": "Mensagem Recente Buffer 10",
+      "key": "contact.mensagem_recente_10",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 10",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "gHDsvzEIbJVlUQVcN7DE",
+      "name": "mensagem recente 18",
+      "key": "contact.mensagem_recente_18",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "hT2CBAmo7igRq5NLFOn9",
+      "name": "Mensagem Recente Buffer 2",
+      "key": "contact.mensagem_recente_2",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "iP7YbStbCh2yUNLPJuDw",
+      "name": "mensagem recente 16",
+      "key": "contact.mensagem_recente_16",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "oiPbtla0NS4a7FLtI8Bg",
+      "name": "Mensagem Recente Buffer 6",
+      "key": "contact.mensagem_recente_6",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 6",
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "uIkt1OmthJ2KmAZkPH30",
+      "name": "mensagem recente 17",
+      "key": "contact.mensagem_recente_17",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": null,
+      "description": null
+    },
+    {
+      "source": "location-v1",
+      "objectKey": "contact",
+      "id": "yeTyMHKDjk1WKRJ4l1o8",
+      "name": "Mensagem Recente Buffer 11",
+      "key": "contact.mensagem_recente_11",
+      "fieldType": "LARGE_TEXT",
+      "placeholder": "Mensagem Recente 11",
+      "description": null
+    }
+  ]
+}

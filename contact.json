@@ -1,0 +1,124 @@
+{
+  "contact": {
+    "id": "Ok3hHLqFgfs12E22nS2H",
+    "dateAdded": "2026-03-13T10:18:50.812Z",
+    "type": "lead",
+    "locationId": "Xb9gDxwxYhdqtprGcb5E",
+    "firstName": "DM",
+    "firstNameLowerCase": "dm",
+    "fullNameLowerCase": "dm automoveis",
+    "lastName": "Automoveis",
+    "lastNameLowerCase": "automoveis",
+    "email": "contatodmautomoveis@gmail.com",
+    "emailLowerCase": "contatodmautomoveis@gmail.com",
+    "phone": "+5511947931642",
+    "city": "São Paulo",
+    "country": "BR",
+    "source": "Facebook",
+    "companyName": "DM Automóveis",
+    "attributionSource": {
+      "sessionSource": "Paid Social",
+      "mediumId": "1854148522045149",
+      "medium": "facebook",
+      "formId": "1854148522045149",
+      "formName": "Forms Zoi Saas Geral",
+      "campaign": "Campanha de Leads - Rafa",
+      "utmCampaign": "Campanha de Leads - Rafa",
+      "campaignId": "120235397592770775",
+      "utmMedium": "Concessionaria — Criativos novos",
+      "utmContent": "React felipe depoimento lucas e vendedor",
+      "adSetId": "120236177169820775",
+      "adId": "120236178879590775",
+      "utmSource": "facebook",
+      "source": "facebook",
+      "referrer": "",
+      "keyword": null,
+      "adSource": "facebook"
+    },
+    "lastAttributionSource": {
+      "sessionSource": "Paid Social",
+      "mediumId": "1854148522045149",
+      "medium": "facebook",
+      "formId": "1854148522045149",
+      "formName": "Forms Zoi Saas Geral",
+      "campaign": "Campanha de Leads - Rafa",
+      "utmCampaign": "Campanha de Leads - Rafa",
+      "campaignId": "120235397592770775",
+      "utmMedium": "Concessionaria — Criativos novos",
+      "utmContent": "React felipe depoimento lucas e vendedor",
+      "adSetId": "120236177169820775",
+      "adId": "120236178879590775",
+      "utmSource": "facebook",
+      "source": "facebook",
+      "referrer": "",
+      "keyword": null,
+      "adSource": "facebook"
+    },
+    "createdBy": {
+      "source": "INTEGRATION",
+      "channel": "ISTIO_MESH",
+      "sourceId": "Facebook",
+      "timestamp": "2026-03-13T10:18:50.812Z"
+    },
+    "followers": [],
+    "assignedTo": "3EX1SB4nwZWMjBaP5jei",
+    "tags": [
+      "ia manual",
+      "ia - ativa"
+    ],
+    "dateUpdated": "2026-03-17T11:52:57.113Z",
+    "customFields": [
+      {
+        "id": "38d0qx3sCAuoXmaypfhe",
+        "value": "Proprietário(a)"
+      },
+      {
+        "id": "Xx0csiRq7ZVXViaUSJ4W",
+        "value": "Nunca usei uma IA"
+      },
+      {
+        "id": "e8B4KVhkUs5PzgDElGxz",
+        "value": "{\n  \"informacoes_do_lead\": {\n    \"Tarefa: Consentimento\": \"concluida\",\n    \"Nome do Cliente\": \"DM\",\n    \"Segmento\": \"\",\n    \"Tipo de oferta\": \"\",\n    \"Leads por mes (trafego pago)\": \"\",\n    \"Time comercial ativo?\": \"\",\n    \"Ticket medio\": \"\",\n    \"Usa CRM hoje?\": \"\",\n    \"Principal dor comercial\": \"\"\n  },\n  \"Status qualificação\": \"\",\n  \"Informações Adicionais\": \"\",\n  \"controle_baixo_volume\": {\n    \"aviso_enviado\": false,\n    \"decisao_continuar\": \"\"\n  },\n  \"controle_agendamento\": {\n    \"permissao_solicitada\": false,\n    \"permissao_concedida\": \"\",\n    \"tentativas_permissao\": 0\n  }\n}"
+      },
+      {
+        "id": "AfYXxvSECIc8EjjMT7ot",
+        "value": "Atendimento"
+      },
+      {
+        "id": "Z10GLKx6vjwnyzXhhill",
+        "value": "Maestro"
+      },
+      {
+        "id": "TbYZKhVkK1AIZR4aW63t",
+        "value": 2
+      },
+      {
+        "id": "6DZpkvyfQYmHyVVnxm5n",
+        "value": [
+          "Score Atualizado"
+        ]
+      },
+      {
+        "id": "AFXirORWBWmtRRdj0baK",
+        "value": "\"author\": \"Agente\", \"message\": \"Olá, DM! Aqui é o Felipe, da ZOI.  Estou entrando em contato para entender melhor o seu momento comercial e verificar se podemos ajudar.  Posso te fazer algumas perguntas rápidas?"
+      },
+      {
+        "id": "U8voJJbzZu2ad5aipD2G",
+        "value": [
+          "Lista info atualizada"
+        ]
+      },
+      {
+        "id": "kcZQuYoff5dLEK1eZOMv",
+        "value": "{\n  \"diretriz_semantica\": {\n    \"tipo\": \"informacao\",\n    \"topico\": \"integracoes\",\n    \"unidades_semanticas\": [\n      \"reconhecer objetivamente que o cliente precisa de integracao com portais/canais especificos\",\n      \"explicar que a compatibilidade e forma de integracao dependem dos portais que ele usa hoje e de como o processo comercial funciona\",\n      \"convidar o cliente a citar quais portais utiliza para que possamos mapear rapidamente o stack e confirmar o melhor cenario de integracao\"\n    ],\n    \"sentimento_cliente_detectado\": \"neutro\"\n  }\n}"
+      },
+      {
+        "id": "wwRjAgnI6yMPorNDWGyq",
+        "value": "{\"comando\":\"CMD_RESPONDER_DUVIDA_ESPECIALIZADA\",\"diretriz\":null,\"motivo\":\"Keyword de integracao com portais detectada na ultima mensagem do lead -> acionar politica especial de integracoes antes do roteiro de qualificacao\"}"
+      }
+    ],
+    "additionalEmails": [],
+    "additionalPhones": []
+  },
+  "traceId": "bf6ef51d-5f5f-4692-8f4e-693be4318627"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "buffer-zoi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "get-contact.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node webhook-mensagem-recente.js",
+    "map:fields": "node map-custom-fields.js",
+    "map:fields:mensagem": "FILTER_KEY_CONTAINS=mensagem_recente node map-custom-fields.js",
+    "mensagem:pull": "node pull-mensagens-recente-txt.js",
+    "mensagem:update": "node update-mensagem-recente-from-txt.js",
+    "webhook:mensagem": "node webhook-mensagem-recente.js",
+    "monitor": "node monitor-workflow-recovery.js",
+    "monitor:once": "RUN_ONCE=true node monitor-workflow-recovery.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
